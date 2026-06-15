@@ -1,0 +1,7 @@
+faster-whisper>=1.2.0
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+
+# Optional, only needed with --diarize.
+# pyannote.audio currently depends on PyTorch and may require Python 3.10-3.12.
+pyannote.audio>=3.1
